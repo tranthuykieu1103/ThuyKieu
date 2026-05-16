@@ -1,0 +1,14 @@
+{
+  "name": "facebook-page-analytics",
+  "version": "1.0.0",
+  "description": "Cong cu phan tich Facebook page: lay 10 post, phan tich tuong tac va nhu cau khach hang, xuat bao cao HTML",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
