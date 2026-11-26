@@ -16,7 +16,7 @@ export const FONT = {
 
 // Chờ font tải xong mới render frame (tránh frame đầu bị font mặc định)
 if (typeof document !== 'undefined') {
-  const handle = delayRender('Loading fonts', {timeoutInMilliseconds: 60000});
+  const handle = delayRender('Loading fonts', {timeoutInMilliseconds: 20000, retries: 3});
   let done = false;
   const finish = () => {
     if (!done) {
@@ -24,7 +24,7 @@ if (typeof document !== 'undefined') {
       continueRender(handle);
     }
   };
-  setTimeout(finish, 15000); // dự phòng: không bao giờ treo render vì font
+  setTimeout(finish, 8000); // dự phòng: không bao giờ treo render vì font
   const probe = 'Dùng AI để edit hàng loạt ỹ ặ';
   Promise.all([
     document.fonts.load(`400 50px "Playfair Display"`, probe),
